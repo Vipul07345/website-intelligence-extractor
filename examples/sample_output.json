@@ -1,0 +1,33 @@
+[
+  {
+    "website": "https://example.com",
+    "domain": "example.com",
+    "status": "completed",
+    "timestamp": "2026-08-16 10:00:00",
+    "time_taken_sec": 1.45,
+    "pages_crawled": 3,
+    "domain_created_at": "1995-08-13",
+    "domain_expires_at": "2027-08-13",
+    "domain_age_years": "31.0 years (11326 days)",
+    "emails": [
+      "contact@example.com",
+      "support@example.com"
+    ],
+    "phones": [
+      "+1 (800) 555-0199"
+    ],
+    "addresses": [
+      "100 Innovation Way, Suite 400, San Francisco, CA 94105"
+    ],
+    "social_links": {
+      "linkedin": "https://linkedin.com/company/example",
+      "facebook": "https://facebook.com/example",
+      "instagram": "https://instagram.com/example",
+      "twitter": "https://twitter.com/example",
+      "youtube": "https://youtube.com/c/example",
+      "github": "https://github.com/example",
+      "tiktok": ""
+    },
+    "homepage_markdown": "# Welcome to Example\n\nExample Domain is used for illustrative examples in documents."
+  }
+]

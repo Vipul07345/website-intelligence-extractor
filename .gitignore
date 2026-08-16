@@ -1,0 +1,50 @@
+# Environment & Credentials
+.env
+.env.local
+*.env
+
+# SQLite Database & Data Storage
+*.db
+*.sqlite
+*.sqlite3
+data/
+!data/.gitkeep
+
+# Local Input & Output Files
+input/
+output/
+urls.csv
+emails.csv
+emails_flat.csv
+*.csv
+!examples/*.csv
+
+# Archives & Compressed Files
+*.zip
+*.tar.gz
+*.rar
+*.7z
+
+# Python Cache & Compiled Files
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.coverage
+htmlcov/
+*.egg-info/
+.eggs/
+
+# Environments
+.venv/
+venv/
+ENV/
+env/
+
+# IDE & OS Metadata
+.vscode/
+.idea/
+*.swp
+*.swo
+.DS_Store
+Thumbs.db

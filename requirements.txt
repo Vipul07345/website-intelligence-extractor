@@ -1,0 +1,9 @@
+requests
+beautifulsoup4
+lxml
+tqdm
+python-whois
+markdownify
+pyairtable
+flask
+flask-cors
